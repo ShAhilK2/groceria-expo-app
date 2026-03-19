@@ -10,7 +10,6 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "simulator": false,
       "bundleIdentifier": "com.skdev8.groceria",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
@@ -29,7 +28,8 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro"
     },
     "plugins": [
       "expo-router",
